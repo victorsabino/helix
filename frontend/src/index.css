@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Mol* viewer CSS — loaded in a @layer so Tailwind/app styles take precedence */
+@layer components {
+  @import "molstar/build/viewer/molstar.css";
+}
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Light, clean, clinical — not a hacker terminal */
+body {
+  font-family: var(--font-sans);
+  background: #fafafa;
+  color: #171717;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d4d4d4; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a3a3a3; }
+
+/* Print */
+@media print {
+  body { background: white !important; color: black !important; }
+  .no-print, nav, aside { display: none !important; }
+  .print\:hidden { display: none !important; }
+  aside, nav, header, .chat-input-area, .knowledge-panel, [data-print-hide="true"] {
+    display: none !important;
+  }
+}

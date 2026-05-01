@@ -1,0 +1,24 @@
+[project]
+name = "helix"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]",
+    "pydantic>=2.0",
+    "pydantic-settings",
+    "sqlalchemy>=2.0",
+    "alembic",
+    "asyncpg",
+    "httpx",
+    "redis[hiredis]",
+    "arq",
+    "python-multipart",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[project.optional-dependencies]
+science = ["rdkit-pypi", "biopython", "pyvcf3", "meeko"]
+dev = ["pytest", "pytest-asyncio", "httpx"]

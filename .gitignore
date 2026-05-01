@@ -1,0 +1,76 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / JS ---
+node_modules/
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# --- Env / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Data / outputs (large, regeneratable) ---
+data/
+test-results/
+*.log
+*.csv
+*.sdf
+*.pdb
+*.pdbqt
+*.dcd
+*.xtc
+!tests/**/*.csv
+!tests/**/*.sdf
+!tests/**/*.pdb
+
+# --- Vendored third-party tools (installed via scripts/install-tools.sh) ---
+reinvent4/
+tools/
+
+# --- Internal planning / personal notes (NOT public) ---
+.local/
+CONTINUE.md
+CONTINUE-PROMPT.md
+PLAN-NEXT.md
+IMPLEMENTATION-PLAN.md
+IMPLEMENTATION-PLAN-V2.md
+DESIGNER_IDE_PLAN.md
+CHAT-SYSTEM-DESIGN.md
+PHASE_COMPLETION_REPORT.md
+
+# --- Backend runtime artifacts ---
+backend/.helix/
+backend/bin/vina
+backend/bin/*.exe
+
+# --- Test artifacts (regenerated on every run) ---
+tests/reports/
+tests/screenshots/
+tests/test-results/
+tests/demos/
+tests/tests/
+**/screenshots/
+**/playwright-report/
+**/demos/recordings/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Claude / agents ---
+.claude/
